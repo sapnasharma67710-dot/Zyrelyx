@@ -1,0 +1,6 @@
+{
+  "name": "Zyrelyx PLE Harness",
+  "description": "Modular multi-agent engineering verification harness with deterministic no-key execution, model fallback cascade, evidence ledger grounding, SHA-256 audit chain, and complete folder-style source codebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
